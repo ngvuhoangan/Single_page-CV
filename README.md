@@ -1,2 +1,2 @@
-https://github.com/ngvuhoangan/Single-page-CV
-https://roadmap.sh/projects/single-page-cv
+## 🔗 Project URL
+https://github.com/ngvuhoangan/Single_page-CV
